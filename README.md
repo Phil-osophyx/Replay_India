@@ -15,4 +15,3 @@
 
 ## Controls
 
-- Tap the bottom arrows to change screens.
