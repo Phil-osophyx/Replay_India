@@ -6,12 +6,5 @@
 2. **The Journey** shows the complete Forgotten, Found, and Forward path.
 3. **Forgotten** contains four small simulations based on traditional games.
 4. **Found** contains modern field-game challenges.
-5. **Forward** presents the games inside a futuristic console interface.
-
-
-
-
-
-
-## Controls
+5. **Forward** presents the games inside a futuristic 
 
