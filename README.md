@@ -4,7 +4,7 @@
 
 1. **Prologue** introduces the idea and visual identity.
 2. **The Journey** shows the complete Forgotten, Found, and Forward path.
-3. **Forgotten** contains four small simulations based on traditional games.
+
 .
 
 
