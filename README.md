@@ -2,8 +2,7 @@
 
 ## The six screens
 
-1. **Prologue** introduces the idea and visual identity.
-2. **The Journey** shows
+1. **Prologue** introduces the idea and visual 
 .
 
 
