@@ -1,8 +1,4 @@
 # RePlay India
 
-## The six screens
-
-1l 
-.
-
+## The six 
 
