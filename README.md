@@ -2,7 +2,7 @@
 
 **Forgotten. Found. Forward.**
 
-RePlay India is an interactive digital experience that celebrates India's gaming heritage by connecting traditional Indian games, modern sports, and the future of digital gaming.
+RePlay India is an interactive digital experience that celebrates India's gaming
 
 The project takes users through three chapters, allowing them to rediscover forgotten childhood games, explore sports played today, and experience creative digital remixes of traditional games.
 
