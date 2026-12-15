@@ -61,7 +61,7 @@ To run the project locally:
 
 RePlay India aims to make traditional Indian games more accessible to the younger generation through interactive digital experiences.
 
-Technology can preserve more than just memories. It can help bring them back to life.
+Technology can preserve more than just memories.
 
 **Learn a game. Teach a friend. Keep the legacy alive.**
 
