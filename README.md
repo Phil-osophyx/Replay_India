@@ -59,9 +59,7 @@ To run the project locally:
 
 ## Project Vision
 
-RePlay India aims to make traditional Indian games more accessible to the younger generation through interactive digital experiences.
-
-Technology can preserve more than just memories.
+RePlay India aims to make traditional Indian games more accessible to the younger generation through interactive digital experience
 
 **Learn a game. Teach a friend. Keep the legacy alive.**
 
