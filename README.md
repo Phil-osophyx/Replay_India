@@ -65,4 +65,4 @@ RePlay India aims to make traditional Indian games more accessible to the younge
 
 ---
 
-Made with curiosity and creativity in India.
+
